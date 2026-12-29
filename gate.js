@@ -36,7 +36,7 @@ async function enter(k){
  aes=key;files=box.files;try{localStorage.setItem(KEY,k.trim())}catch{}
  document.open();document.write(box.html);document.close()
 }
-const LOGIN='<button id="in">구글로 로그인</button><p class="s">카카오톡에서 열었다면 로그인이 막혀. 오른쪽 아래 메뉴에서 ‘다른 브라우저로 열기’를 눌러 줘.</p>';
+const LOGIN='<button id="in">구글로 로그인</button><p class="s"><span>카카오톡에서는 로그인이 안 돼.</span><span>메뉴에서 ‘다른 브라우저로 열기’를 눌러 줘.</span></p>';
 function door(t){say(t,LOGIN);$('in').onclick=async()=>{
  try{const p=new au.GoogleAuthProvider();p.setCustomParameters({prompt:'select_account'});await au.signInWithPopup(auth,p);await pass()}
  catch(e){if(/closed-by-user|cancelled/.test(e?.code))return;door(/blocked/.test(e?.code)?'로그인 창이 막혔어. 팝업을 허용하고 다시 눌러 줘.':'로그인하지 못했어. 크롬으로 열어서 다시 해 봐. ('+String(e?.code||e?.message||'').slice(0,60)+')')}}}
