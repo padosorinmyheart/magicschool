@@ -1,7 +1,7 @@
 // 문지기 : 구글로 로그인한 사람 가운데 명단에 있는 사람에게만 열쇠를 건넨다.
 // 저장소에 있는 파일은 모두 잠겨 있어서, 열쇠가 없으면 읽을 수 없다.
 const FB='https://www.gstatic.com/firebasejs/10.12.2/';
-const CONF={"apiKey": "AIzaSyAPmsABP9t8oq6rTiioGR-wrWEGhTHBidQ", "authDomain": "hhgitae-fridge.firebaseapp.com", "projectId": "hhgitae-fridge", "storageBucket": "hhgitae-fridge.firebasestorage.app", "messagingSenderId": "1004282581477", "appId": "1:1004282581477:web:5ee2d75d7068fa0d959f0c"};
+const CONF={"apiKey": "AIzaSyBcJesQJG0aVYP-RuNNxg5NLJJ-YNyrXIk", "authDomain": "magic-skool.firebaseapp.com", "projectId": "magic-skool", "storageBucket": "magic-skool.firebasestorage.app", "messagingSenderId": "272627187984", "appId": "1:272627187984:web:dd0278fb985f8659b12595"};
 const KEY='ddungi-key',$=i=>document.getElementById(i),say=(t,b='')=>{$('say').textContent=t;$('act').innerHTML=b};
 let files={},aes=null,auth=null,au=null,fs=null,db=null,known;
 const ready=(async()=>{
